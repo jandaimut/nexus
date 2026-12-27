@@ -1,0 +1,283 @@
+/* Dragon222: hitam, merah #9b0000, emas #d4af37. */
+:root {
+    --drg-red: #9b0000;
+    --drg-red-bright: #c41e24;
+    --drg-red-dark: #6b0000;
+    --drg-gold: #d4af37;
+    --drg-gold-light: #f0d875;
+    --drg-gold-dark: #b8941f;
+    --drg-black: #100808;
+    --drg-ink: #1a1206;
+}
+
+body {
+    background-color: var(--drg-black);
+    color: #c4b49a;
+}
+
+a {
+    color: var(--drg-gold);
+}
+
+a:focus,
+a:hover {
+    color: var(--drg-gold-light);
+}
+
+.topbar-container {
+    background: #0c0707;
+    border-bottom: 1px solid #4a3018;
+}
+
+.topbar-left-section .live-chat {
+    background-color: var(--drg-red);
+}
+
+.topbar-left-section .live-chat:hover {
+    background-color: var(--drg-red-dark);
+}
+
+.topbar-left-section .topbar-item a.download-apk-btn,
+.topbar-left-section .topbar-item a.download-apk-btn:hover {
+    background-color: var(--drg-gold-dark);
+    color: var(--drg-ink);
+}
+
+.site-header {
+    background: #140a0a;
+    border-bottom: 3px solid var(--drg-gold);
+    box-shadow: inset 0 -1px 0 #f0d875, 0 2px 0 #6b0000;
+}
+
+.site-header .top-menu > li {
+    color: #e6d3a0;
+}
+
+.site-header .top-menu > li[data-active="true"],
+.site-header .top-menu > li:hover {
+    color: var(--drg-ink);
+    background-image: linear-gradient(to bottom, #f0d875 0%, #d4af37 52%, #8a6210 100%);
+}
+
+.site-header .top-menu > li > a,
+.site-header .top-menu > li > a:hover,
+.site-header .top-menu > li[data-active="true"] > a {
+    color: inherit;
+}
+
+.site-header .top-menu .game-list {
+    background-color: rgba(16, 8, 8, 0.96);
+    border-top: 3px solid var(--drg-gold);
+    border-bottom-color: var(--drg-gold);
+}
+
+.top-menu .game-list > li > a .background {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #6b0000 99.99%);
+    border-color: var(--drg-gold);
+}
+
+.login-panel .login-button,
+.login-panel .login-button:hover {
+    color: #fff;
+    background: linear-gradient(180deg, #c41e24 0%, #9b0000 100%);
+    border: 1px solid #6b0000;
+}
+
+.login-panel .register-button,
+.login-panel .register-button:hover {
+    color: var(--drg-ink);
+    background: linear-gradient(180deg, #f0d875 0%, #d4af37 55%, #b8941f 100%);
+    border: 1px solid #ffe08a;
+}
+
+.login-panel .forgot-password-link,
+.login-panel .forgot-password-link:hover {
+    color: var(--drg-gold-light);
+}
+
+.btn.btn-primary,
+.standard-button-group .btn-primary,
+.modal-footer .btn-primary,
+.play-now,
+.promotion-item .click-for-get-promo-button,
+.promotion-item-details .click-for-get-promo-button {
+    color: #fff !important;
+    background: linear-gradient(180deg, #c41e24 0%, #9b0000 100%) !important;
+    border-color: #6b0000 !important;
+}
+
+.btn.btn-primary:hover,
+.standard-button-group .btn-primary:hover,
+.modal-footer .btn-primary:hover,
+.play-now:hover,
+.promotion-item .click-for-get-promo-button:hover,
+.promotion-item-details .click-for-get-promo-button:hover {
+    color: #fff !important;
+    background: linear-gradient(180deg, #9b0000 0%, #6b0000 100%) !important;
+}
+
+.announcement-container {
+    background-color: #2a1012;
+    color: var(--drg-gold-light);
+    border: 1px solid #4a3018;
+}
+
+.announcement-container [data-section="announcements"] {
+    background: #1a0c0c;
+}
+
+.announcement-container .announcement-list li,
+.notice ul li {
+    color: #f6e7c1;
+}
+
+.home-inner-container .home-progressive-jackpot {
+    color: #fff;
+    background-image: linear-gradient(90deg, #3a0000 0%, #9b0000 50%, #3a0000 100%);
+    box-shadow: 0 0 28px rgba(107, 0, 0, 0.55), inset 0 0 0 1px rgba(155, 0, 0, 0.7);
+}
+
+.home-inner-container .home-progressive-jackpot .outer-container {
+    background-color: #1a0506;
+    box-shadow: inset 0 0 22px rgba(107, 0, 0, 0.75);
+}
+
+.home-inner-container .home-progressive-jackpot .inner-container {
+    background-image: linear-gradient(180deg, #9b0000 0%, #4a0000 100%);
+}
+
+.home-inner-container .home-progressive-jackpot .border-container {
+    background-color: rgba(42, 0, 0, 0.92);
+    border-color: #9b0000;
+    box-shadow: inset 0 0 0 1px rgba(155, 0, 0, 0.55), 0 0 18px rgba(107, 0, 0, 0.4);
+}
+
+.home-inner-container .home-progressive-jackpot .jackpot-container {
+    color: #fff;
+    background-image: linear-gradient(180deg, #c41e24 0%, #6b0000 100%);
+}
+
+.home-inner-container .home-progressive-jackpot .jackpot-inner-container {
+    background-color: #2a0608;
+}
+
+.home-inner-container .home-progressive-jackpot .jackpot-border-container {
+    border-color: #9b0000;
+}
+
+.home-inner-container .home-progressive-jackpot .jackpot-currency,
+.home-inner-container .home-progressive-jackpot #progressive_jackpot {
+    color: #fff;
+    text-shadow: 0 0 14px rgba(155, 0, 0, 0.85), 0 2px 0 #3a0000;
+}
+
+.home-inner-container .home-progressive-jackpot .jackpot-play-text,
+.home-inner-container .home-progressive-jackpot .jackpot-play-text label {
+    color: #fff;
+    text-shadow: 0 0 12px rgba(107, 0, 0, 0.7);
+}
+
+.popular-game-title-container .container-title span,
+.home-game-list-container .container-title span {
+    color: var(--drg-ink);
+    background: linear-gradient(180deg, #f0d875 0%, #d4af37 60%, #8a6210 100%);
+    background-color: var(--drg-gold);
+}
+
+.popular-game-title-container .container-title span:after,
+.home-game-list-container .container-title span:after {
+    background-color: var(--drg-gold-dark);
+}
+
+.popular-game-title-container .container-content,
+.home-game-list-container .container-content {
+    border-color: var(--drg-gold-dark);
+}
+
+.home-game-list-container .container-content .game-list .game-item .game-name,
+.popular-game-title-container .container-content .game-list .game-item .game-name,
+.game-list .game-name {
+    color: var(--drg-gold-light) !important;
+}
+
+.popular-games .nav-tabs > li > a {
+    background-color: #1a0c0c;
+    color: #f6e7c1;
+}
+
+.popular-games .nav-tabs > li.active > a,
+.popular-games .nav-tabs > li.active > a:hover,
+.popular-games .nav-tabs > li.active > a:focus,
+.popular-games .nav-tabs > li > a:hover,
+.nav-tabs > li > a:hover {
+    background: linear-gradient(180deg, #c41e24, #6b0000) !important;
+    background-color: var(--drg-red) !important;
+    color: #fff !important;
+    border-color: var(--drg-red-dark) !important;
+}
+
+.popular-games .tab-pane,
+.popular-games {
+    background-color: #120a0a;
+}
+
+.popular-games .tab-content {
+    border-color: #4a3018;
+}
+
+.popular-games [data-section="left"] .section-title,
+.winners-ticker ul li .winner-amount {
+    color: var(--drg-gold-light);
+}
+
+.banner .carousel-indicators .active,
+.banner .carousel-indicators .slick-active {
+    background: var(--drg-gold);
+    background-color: var(--drg-gold);
+    border-color: var(--drg-gold);
+}
+
+.provider-container {
+    border-color: #4a3030;
+    color: #c4b49a;
+}
+
+.provider-container > h5 {
+    color: var(--drg-gold);
+    background-color: #100808;
+}
+
+.site-footer {
+    background-color: #0c0707;
+    background-image: none;
+    border-top: 2px solid var(--drg-gold);
+}
+
+.footer-links > li > a {
+    color: #c4b49a;
+}
+
+.footer-links > li > a:hover {
+    color: var(--drg-gold-light);
+}
+
+.site-description h1,
+.site-description h2,
+.site-description h3,
+.site-description a {
+    color: var(--drg-gold);
+}
+
+.contact-list > li a {
+    color: var(--drg-gold);
+}
+
+.contact-list > li a i {
+    background: var(--drg-red);
+    color: var(--drg-gold-light);
+}
+
+.user-info .wallet-container .balance,
+.user-info .wallet-container .locked-balance {
+    color: var(--drg-gold-light);
+}
